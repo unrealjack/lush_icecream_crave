@@ -1,5 +1,5 @@
 {
-  "name": "lushmadetocrave",
+  "name": "lush-icecream-crave",
   "compatibility_date": "2026-11-26",
   "build": {
     "command": "python3 -m zipfile -e LUSH_Netlify_Cloudflare.zip public"
