@@ -1,0 +1,4 @@
+/.site-build-*/
+/.wrangler/
+/node_modules/
+/public/

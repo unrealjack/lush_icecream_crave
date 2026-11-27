@@ -1,0 +1,11 @@
+{
+  "name": "lush-icecream-crave-assets",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build-site.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "html-minifier-terser": "7.2.0"
+  }
+}
