@@ -1,5 +1,5 @@
 import { execFileSync } from "node:child_process";
-import { access, copyFile, mkdtemp, readFile, readdir, rename, rm, writeFile } from "node:fs/promises";
+import { copyFile, mkdtemp, readFile, readdir, rename, rm, writeFile } from "node:fs/promises";
 import { extname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { transform } from "esbuild";
@@ -15,7 +15,7 @@ try {
     cwd: root,
     stdio: "inherit",
   });
-  await access(join(staging, "index.html"));
+  await copyFile(join(root, "index.html"), join(staging, "index.html"));
 
   const assets = await readdir(staging, { withFileTypes: true, recursive: true });
   for (const asset of assets) {
