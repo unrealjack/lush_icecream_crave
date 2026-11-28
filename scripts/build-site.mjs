@@ -15,7 +15,9 @@ try {
     cwd: root,
     stdio: "inherit",
   });
-  await copyFile(join(root, "index.html"), join(staging, "index.html"));
+  for (const path of ["index.html", "story.js"]) {
+    await copyFile(join(root, path), join(staging, path));
+  }
 
   const assets = await readdir(staging, { withFileTypes: true, recursive: true });
   for (const asset of assets) {
