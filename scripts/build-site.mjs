@@ -15,7 +15,7 @@ try {
     cwd: root,
     stdio: "inherit",
   });
-  for (const path of ["index.html", "story.js"]) {
+  for (const path of ["index.html", "story.js", "site.css", "media/lush-logo.webp"]) {
     await copyFile(join(root, path), join(staging, path));
   }
 
