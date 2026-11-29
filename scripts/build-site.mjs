@@ -15,7 +15,14 @@ try {
     cwd: root,
     stdio: "inherit",
   });
-  for (const path of ["index.html", "story.js", "site.css", "media/lush-logo.webp"]) {
+  for (const path of [
+    "index.html",
+    "site.css",
+    "story.js",
+    "media/lush-logo.webp",
+    "robots.txt",
+    "sitemap.xml",
+  ]) {
     await copyFile(join(root, path), join(staging, path));
   }
 
@@ -44,7 +51,6 @@ try {
       await writeFile(file, code);
     }
   }
-  await copyFile(join(root, "robots.txt"), join(staging, "robots.txt"));
 
   await rm(output, { recursive: true, force: true });
   await rename(staging, output);

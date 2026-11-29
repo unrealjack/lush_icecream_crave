@@ -9,3 +9,5 @@ Disallow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://lush-icecream-crave.thebrownieaffairr.workers.dev/sitemap.xml
